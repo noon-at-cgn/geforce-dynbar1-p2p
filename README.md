@@ -246,6 +246,9 @@ make modules -j"$(nproc)"
 (cd kernel-open && sha256sum nvidia*.ko > SHA256SUMS)    # the pins the scripts check
 ```
 
+On Linux kernel 7.0 the 615.71.09 source needs two NVIDIA buildfix patches first; see
+[Building on Linux kernel 7.0](docs/build-linux-7.0.md).
+
 ### Configure
 
 The scripts are in `contrib/`. In `contrib/config.sh`, set:
